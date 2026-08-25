@@ -4,3 +4,11 @@ dist
 *.log
 rules/
 CLAUDE.md
+
+/src/generated/prisma
+
+# Prisma-installed AI agent skill bundle (not project-specific)
+.claude/
+.windsurf/
+.agents/
+skills-lock.json
